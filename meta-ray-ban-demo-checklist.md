@@ -39,7 +39,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the rep
 - [ ] Note: OOrion has been reported to work once and then stop connecting — if it fails, note it and try again.
 - [ ] Try OOrion "find my cat" — it takes photos every few seconds and beeps to indicate where the pet is (left/right sometimes muddled).
 - [ ] Note: OOrion descriptions update about every 2 seconds in Nearby Objects mode, and there is a ~15-minute time limit with Meta glasses — then close and restart.
-- [ ] Note: OOrion runs on daily AI credits and can cut off mid-use; ScribeMe is unlimited.
+- [ ] Note: OOrion has a daily generative-AI credit allowance and can cut off mid-use. ScribeMe was described as unlimited in a Sep–Oct 2026 user comparison, but verify current plan limits and subscription terms rather than assuming either service's allowance is unchanged.
 
 - [ ] OOrion can be trained to find a personal object not in its database — a commenter, Facebook, 2 Apr 2026.
 - [ ] OOrion works in Norwegian (with translation quirks); you can turn off the app's voice and use the phone's VoiceOver instead — a commenter, Facebook, 3 Apr 2026.
@@ -99,6 +99,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the rep
 - [ ] Call Be My Eyes ("Hey Meta, Be My Eyes") and ask a volunteer to identify something — e.g. the flavours of cans, or weights at the gym.
 - [ ] Try an Aira call through the glasses — note whether video and audio both work (some Gen 2 users reported the video feed failing).
 - [ ] Ask Aira to guide you through a space — e.g. around a shop, or from one point to another.
+- [ ] If the Aira camera feed fails, record all relevant versions before troubleshooting. Aira's 22 Oct 2026 guidance listed Meta AI 129.01/.1 or later, Aira Explorer 4.18.4 and Meta's Aira integration software 8.0.0; update each glasses pair, restart the phone for 30 seconds, close excess apps, open Meta AI before powering the glasses on, wait for connection, then open Aira. These are historical version numbers, not a claim that they are still current. [Aira's versioned guidance](https://aira.groups.io/g/main/message/24186).
 - [ ] Note: there is no voice command to start an Aira call — check how the call is started.
 - [ ] Try long-pressing the touchpad to call a Be My Eyes volunteer (new feature — check it is enabled in the Meta AI app accessibility settings).
 - [ ] Try "Hey Meta, Be My Eyes with [name or company]" to reach a trusted contact or trained support rep.
@@ -110,6 +111,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the rep
 - [ ] Test the Gen 3 action button's one-assignment-at-a-time behaviour. Try changing the assigned task/custom prompt; community reports say a custom prompt should be under 50 characters and may not persist, so keep a copy. Do not confuse a Meta AI custom prompt with launching a third-party app.
 - [ ] Aira can connect to a PC and remotely control it (not through the glasses) — a commenter, Facebook, 20 Nov 2025.
 - [ ] Update connected apps individually: Meta AI app > connected apps (Aira, ScribeMe, OOrion) — each has its own update button; both pairs can be updated at once — Martin Frazier, Facebook, 23 Oct 2026.
+- [ ] Test ScribeMe's current public Live Assist integration with the glasses: ask it to read signs, locate a doorway or seat, and describe changing surroundings. ScribeMe's official Meta-glasses integration was released in July 2026; do not assume the old phone-camera-only limitation still applies. Check the current app version and platform-specific pairing steps.
 - [ ] If upgrading from an old ScribeMe beta installation, use the beta-to-public migration workaround only if needed: disconnect the glasses in ScribeMe settings, close the app, turn off developer mode in Meta AI, reopen Meta AI, then follow the current ScribeMe pairing steps. This is a historical migration workaround, not a requirement for every new public installation — Martin Frazier, Facebook, 19 Jul 2026.
 - [ ] OOrion stop: say "Hey Meta, hang up this call" to return control to Meta AI — Michael Coughlin, Facebook, 20 Oct 2026.
 ## I. Live AI and live translation
@@ -362,13 +364,13 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the rep
 - [ ] Try "Hey Meta, look and read this info" / "Hey Meta, look and read directions" for cooking instructions on a box — note that the glasses sometimes invent a wrong temperature/time instead of saying they cannot see the instructions — Troy Burnham / Monte Single, SmartGlasses, 1 Jun 2026. (Groups.io archive)
 - [ ] Frozen-meal box orientation tip: put the box on the table long side left-to-right, feel for the flap edge at the ends — if the flap edges are on the bottom you are looking at the front; turn the box over, the cooking directions are usually on the back — Monte Single, SmartGlasses, 25 Jun 2026. (Groups.io archive)
 - [ ] Note: the automatic battery-percentage announcement on putting the glasses on can disappear (e.g. after re-pairing/updating) and then occur only after a full power-off reboot — Tom Behler, SmartGlasses, 21 Jun 2026. (Groups.io archive)
-- [ ] Note: Meta One Premium includes premium device support — faster access to human experts trained on AI glasses (US and Canada, English only); Conversation Focus is free for 3 hours a month, 15 hours a month for Premium subscribers; no subscription is required to use the glasses — Meta Help Center via David Goldfield / Monte Single, SmartGlasses, 23 Jun 2026. (Groups.io archive)
+- [ ] Historical plan note (23 Jun 2026): Meta One Premium was reported to include faster human support in the US/Canada (English only), with Conversation Focus at 3 hours/month free and 15 hours/month for Premium; basic glasses use did not require a subscription. Treat the names, prices and allowances as historical pending current confirmation.
 - [ ] Ask how long a product can be safely stored while clearing out a cupboard — Tessa, SmartGlasses, 8 Jul 2026. (Groups.io archive)
 - [ ] Ask Meta AI to read your emails aloud hands-free ("Recall Email", version 25.0 — not v26 as the announcement suggested; English, US and Canada only) — Meta version 26 announcement, SmartGlasses, 30 Jun 2026; corrected by Tom Behler, 19 May 2026 (Groups.io archive)
 - [ ] Try in-call voice commands: mute, unmute, toggle camera and hang up hands-free while on a call (version 26) — Meta version 26 announcement, SmartGlasses, 30 Jun 2026. (Groups.io archive)
 - [ ] Try changing the Meta AI voice rate (0.75×–1.75×) and voice: Meta AI app > glasses settings > Meta AI (Experiences) > Language and voice — the glasses must be on or settings are dimmed, and after choosing a voice you must also choose a speech sound range (HIGH/LOW etc.) and tap SAVE (top right) or the change does not stick — Troy Burnham / Joe Lonergan / a commenter, SmartGlasses, 25 Jun–1 Jul 2026. (Groups.io archive)  earlier instances — Jeff Kenyon, 4 Feb 2026 (could only hear samples, unable to change anything); the fix is to check the pitch/level before saving, then tap SAVE at the top right (a commenter, 4 Feb 2026); Dominique Farrell, 28 Jan 2026: the same — select the voice, check its pitch first, then Save. (Groups.io archive)
 - [ ] Note: a Be My Eyes group call started from the glasses may connect to a random volunteer instead of the named member — start it from the phone app and double-press the capture button to move video to the glasses — Mary Rickert / Ernie Mulligan, SmartGlasses, 30 Jun 2026. (Groups.io archive)
-- [ ] Note: the Meta One subscription (Premium ~$19/month, basic ~$7/month) is rolling out; the free option remains — Tessa, SmartGlasses, 30 Jun 2026. (Groups.io archive)
+- [ ] Subscription check: a 28 Nov 2026 SmartGlasses discussion says Meta and EchoVision both impose usage limits and that users may be notified when free allowances are exceeded, but it did not establish exact current tiers, prices or quotas. Check the current official plan pages before quoting a price or allowance. [Discussion](https://groups.io/g/SmartGlasses/message/6557).
 
 ## O. Further test points — Groups.io archive, pages 36–37 (Jun 2025)
 
