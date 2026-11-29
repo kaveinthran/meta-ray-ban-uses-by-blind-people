@@ -1,6 +1,6 @@
 # Meta Ray-Ban demo checklist — things to test
 
-A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280 specific uses blind users actually reported (compiled 28 Nov 2026, updated the same day with a gap analysis of the SmartGlasses list, the Facebook group, AppleVis, podcasts and Mastodon). Work through it in order, or pick the sections that matter. For each test, note what the glasses got right, what they got wrong, and what they refused to do. After the demo, note the three things that worked best and the three that failed — that is the most useful summary.
+A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the reported uses in the main research document (393 numbered entries as of 29 Nov 2026). Refreshed 29 Nov 2026 with late-November mailing-list reports and corrections to navigation, Aira, Muse, language support, audio accessibility and third-party development. Work through it in order, or pick the sections that matter. For each test, note what the glasses got right, what they got wrong, and what they refused to do. After the demo, note the three things that worked best and the three that failed — that is the most useful summary.
 
 ## A. Reading sign boards
 
@@ -16,11 +16,13 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 - [ ] Read a page of a book word for word — use the prompt "Meta, perform OCR on this document and read it word for word".
 - [ ] Read a restaurant menu, then ask specific questions: which salads are on it, what is in a dish, what are the prices.
 - [ ] Read a letter and a bill — check it reads the numbers (amount owed, due date), not just a summary.
+- [ ] Test a multi-column page (newspaper, statement or menu): ask Meta to preserve column order and check whether it jumps between columns or omits lines.
+- [ ] Test a multi-page document from beginning to end; check whether it can continue without silently summarising or skipping pages.
 - [ ] Read a short printed note, e.g. a flyer or a greeting card — including handwriting if available.
 - [ ] Read a pregnancy test privately.
 - [ ] Scan a QR code just by looking.
 - [ ] Make a note of a phone number read off a printed note, door, mail or flyer.
-- [ ] Watch out: Meta AI often summarises or adds details instead of reading verbatim — the OCR prompt is the workaround. Small print is a known weak spot, and labels must face the camera.
+- [ ] Watch out: Meta AI may summarise, omit, reorder or invent details instead of reading verbatim. Test the same page with the explicit OCR prompt and with Live AI; compare every line against the source. Small print and dense layouts remain weak spots. Do not use the result as the sole source for sensitive numbers or financial details.
 
 - [ ] Stand still and close to the item until Meta replies, when reading labels in a supermarket — a commenter, Facebook, 18 Sep 2026.
 - [ ] Reading prompts from the community guide: "read all visible text word for word", "do not summarize, read everything", "read the next line", "repeat the last sentence", "continue reading", "read each item and price line by line", "read the prescription label exactly" — Honorata Kaz guide, Facebook, 3 Jan 2026.
@@ -74,7 +76,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 - [ ] Walk into an unfamiliar room and ask "What's in here?" — check the layout description.
 - [ ] Find an empty seat in a room.
 - [ ] Find an exit door.
-- [ ] Ask for walking directions to a nearby place — note that directions give approximate distance only, no turn-by-turn.
+- [ ] Ask for turn-by-turn pedestrian directions to a nearby destination — Meta v28 introduced this feature (2 Sep 2026), so the old "approximate distance only" note is outdated. Record whether each instruction is audible through the glasses, whether it announces cross streets and crossings, and whether it reroutes clearly. Availability may vary by country and city.
 - [ ] Try indoor navigation in a mall or station.
 - [ ] Check when the next train is arriving.
 - [ ] Locate a specific cab by its number.
@@ -91,7 +93,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 - [ ] Find an accessible pedestrian signal button: "Hey Meta, where is the accessible pedestrian signal button" — Honorata Kaz guide, Facebook, 3 Jan 2026.
 - [ ] Ask what cafes are in the area, with follow-ups on opening hours, food type and menu options — Vision Ireland (Joe Lonergan), SmartGlasses, 1 Oct 2026 (Groups.io archive).
 - [ ] Try asking the glasses to find a specific address while walking — unconfirmed whether it works (Mich Verrier's open question, SmartGlasses, 29 Sep 2026, Groups.io archive).
-- [ ] Test walking directions on a familiar route first — Meta's walking directions are designed for sighted people and have led a blind user onto unknown roads (Kevin Minor, SmartGlasses, 25 Oct 2026).
+- [ ] Test walking directions on a familiar route first, with a cane or guide dog and a sighted safety partner if appropriate. Check cross-street announcements, traffic awareness, driveway-versus-intersection distinctions, safe crossing prompts and rerouting. A blind user reported being directed onto an unsafe road; turn-by-turn availability does not make this a mobility aid (Kevin Minor, SmartGlasses, 25 Oct 2026).
 ## H. Be My Eyes and Aira through the glasses
 
 - [ ] Call Be My Eyes ("Hey Meta, Be My Eyes") and ask a volunteer to identify something — e.g. the flavours of cans, or weights at the gym.
@@ -104,16 +106,17 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 - [ ] Note: the Be My Eyes camera sits on the left of the frame, field of view about 70° horizontal and 86° vertical; volunteers cannot zoom or switch cameras — turn your head slowly.
 
 - [ ] Aira free minutes: unpaid members get a free five-minute call every ~36–48 hours; paid members a free 35-minute call every 24 hours; £20/month for a 30-minute package — a commenter, Facebook, Aug 2026.
-- [ ] Configure the action button to launch Aira — Sarai Bucciarelli / Steve Nutt, SmartGlasses, 24–27 Nov 2026.
+- [ ] Do **not** assume the Meta action button can launch Aira: Aira's Community Support Specialist said "not at this time" (25 Nov 2026). Separately test the Aira "Hey Siri" Shortcut, which can open Aira Explorer and initiate a call; this is a Siri/phone shortcut, not direct action-button integration. [Aira's answer](https://aira.groups.io/g/main/message/24270); [Siri Shortcut demo](https://www.youtube.com/watch?v=aNNXbAJiMxw).
+- [ ] Test the Gen 3 action button's one-assignment-at-a-time behaviour. Try changing the assigned task/custom prompt; community reports say a custom prompt should be under 50 characters and may not persist, so keep a copy. Do not confuse a Meta AI custom prompt with launching a third-party app.
 - [ ] Aira can connect to a PC and remotely control it (not through the glasses) — a commenter, Facebook, 20 Nov 2025.
 - [ ] Update connected apps individually: Meta AI app > connected apps (Aira, ScribeMe, OOrion) — each has its own update button; both pairs can be updated at once — Martin Frazier, Facebook, 23 Oct 2026.
-- [ ] ScribeMe beta-to-public switch: disconnect the glasses in ScribeMe settings, close the app, turn off developer mode in the Meta AI app, reopen the Meta AI app, then pair in ScribeMe step by step; developer mode is not needed once an app is public — Martin Frazier, Facebook, 19 Jul 2026.
+- [ ] If upgrading from an old ScribeMe beta installation, use the beta-to-public migration workaround only if needed: disconnect the glasses in ScribeMe settings, close the app, turn off developer mode in Meta AI, reopen Meta AI, then follow the current ScribeMe pairing steps. This is a historical migration workaround, not a requirement for every new public installation — Martin Frazier, Facebook, 19 Jul 2026.
 - [ ] OOrion stop: say "Hey Meta, hang up this call" to return control to Meta AI — Michael Coughlin, Facebook, 20 Oct 2026.
 ## I. Live AI and live translation
 
 - [ ] Turn on Live AI and walk through a place — see whether the description keeps up as things change (it is slow to update and can lock onto one thing).
 - [ ] Ask Live AI to alert you when you reach something — it will not proactively alert; it only answers when prompted again.
-- [ ] Try live translation between English and Spanish (Malay live translation is not supported).
+- [ ] Try live translation between English and Spanish. Separately test Meta AI voice commands in Malaysian (Bahasa Melayu) if using a supported Malaysian-market device with v30; this is not proof that Malay is available as a Live Translation language.
 - [ ] Try conversation focus in a noisy room — the glasses amplify the voice of the person you are looking at.
 - [ ] Ask Live AI to describe the view from a car passenger seat.
 - [ ] Note: Live AI stops working at 60% charge (reported).
@@ -129,6 +132,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 
 - [ ] Make a hands-free call and send a message without touching the phone.
 - [ ] Listen to music or an audiobook while walking — check the open-ear sound and whether you can still hear the environment.
+- [ ] Test the right-arm touch gestures: single tap to resume/pause media, slide forward/back to raise/lower volume, double-tap to answer/end a call. Check whether a stray touch starts the last-played media.
 - [ ] Read a text message privately through the glasses.
 - [ ] Take a photo by voice ("Hey Meta, take a photo") and send it to a WhatsApp contact.
 - [ ] Start a WhatsApp audio call, then double-tap the capture button to share the camera view with the person helping you.
@@ -137,6 +141,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 - [ ] Try "Hey Meta, call that number" while reading a document.
 - [ ] Try putting AirPods in while wearing the glasses — audio comes through the AirPods.
 - [ ] Check the voice commands: "Hey Meta, battery status", "pair Bluetooth", "connect to Wi-Fi", "set a reminder".
+- [ ] If Muse is enabled for the glasses, test a hands-free capture-to-action workflow: save an overheard product name, compare prices including shipping, draft a message, check calendar availability, or extract a flyer date/address for a calendar entry. Verify each connector permission separately; review drafts and confirm before anything is sent or published. Record which steps require the Muse app and VoiceOver.
 - [ ] Try Audible voice control: skip chapters back and forth by voice.
 - [ ] Try identifying a song playing overhead in a shop.
 - [ ] Try SoundScape through the glasses — start it on the phone before putting the glasses on. Hear what you pass on the left from the left side and right from the right; audio beacons to a destination — Mich Verrier, SmartGlasses, 25 Oct 2026. (SoundScape/Voice Vista do not connect to the glasses — they run on the phone and use whatever headphones are connected; the glasses are merely the Bluetooth headphones — Frank Ventura.)
@@ -165,13 +170,14 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 ## L. Battery, fit and practical checks
 
 - [ ] Check battery: Live AI drains it fast (20–30 minutes reported); Aira about 70 minutes. Note how long the demo lasts on one charge.
-- [ ] Try the fit: weight, slipping, comfort over time. Check the action button (Gen 3) — can it be set to Be My Eyes or "describe what's around me"? Answered: yes — set a custom prompt, e.g. Steve Nutt's "Look and tell me what you see in detail" ("Works every time"), via Meta AI app > device settings > Controls > action button > custom prompt — Frank Ventura / Steve Nutt, SmartGlasses, 5–6 Nov 2026.
+- [ ] Try the fit: weight, slipping, comfort over time. Check the Gen 3 action button — it supports a configurable action/custom prompt, but only one assignment at a time; test changing it and whether the prompt persists. Do not expect it to launch Aira directly.
 - [ ] Check what happens with no signal — in some shops and supermarkets the glasses do nothing at all.
 - [ ] Check charging: the case and glasses signal with a blue light and no audio tone — confirm how a blind user knows they are charged.
 - [ ] Note the microphone in noise — traffic, wind, a hawker centre.
 - [ ] Check the wiggle fix: if the glasses won't charge in the case, wiggle them side to side.
 - [ ] Check the privacy settings: turn off "Hey Meta" if you want, keep photos off Meta's cloud, stop sharing additional usage data, and disable "Store visual data from AI experiences".
 - [ ] Check the firmware version (Device settings > General > About); updates come through the app, not the App Store.
+- [ ] Test v29 audio accessibility: Device settings > Audio > Accessibility > Mono audio and Audio balance. Mono should send the same sound to both sides; balance should shift Meta AI responses/notifications toward the selected ear.
 - [ ] Note: the glasses pair to one phone at a time — to use them with another phone you must unpair and re-pair (or turn Bluetooth off on the devices not being used).
 - [ ] Note: in heavy rain the FAQ says remove the glasses; a hooded jacket, cap or umbrella are the reported workarounds.
 - [ ] Note: the warranty form is partly inaccessible; if buying from Best Buy, note the replacement/protection option and that the warranty does not transfer to a replacement pair.
@@ -187,6 +193,8 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 - [ ] A local optical shop can put a prescription into Meta glasses — a commenter, Facebook, 2 Sep 2026.
 - [ ] Check where the camera is on your model — Ray-Ban: upper left from the wearer's perspective (hold items slightly to the left); Oakley Vanguard: centre — Butch / Sieghard Weitzel / Steve Nutt, SmartGlasses, 23–27 Oct 2026.
 - [ ] Check the firmware version: Meta AI app > Device settings > General > About; firmware updates are not automatic even with auto-updates on — Shaun Oliver / Troy Burnham, SmartGlasses, Oct 2026.
+- [ ] On iPhone with iOS 27.2, check whether firmware 130 routes VoiceOver to the glasses when they power on even if Bluetooth audio is set to Speaker; test switching VoiceOver output back to iPhone with the rotor (single-user report, Sarah k Alawami, 24 Nov 2026).
+- [ ] On Gen 3, test both speakers independently, after several hours of use, and after a restart; one user reported speaker failure after five hours and returned the pair after resets failed.
 - [ ] Nose pads can cover the wear sensors and stop the glasses working — check pads do not cover the half-moon sensor areas — Kay Malmquist, SmartGlasses, 29 Aug 2026.
 - [ ] Look for the community member's smart-glasses guide in the Facebook group files (Description and Orientation; Finding Help in Public and Crowded Places; Using the Smart Glasses as a Reading Assistant) — a commenter, Facebook, 17 Nov 2026.  The guide was uploaded to the group file folder on 3 Jan 2026 (Honorata Kaz) — earlier than the 17 Nov 2026 mention; prompts from it are in the checklist above.
 - [ ] Meta veteran AI glasses accessibility training — a commenter, Facebook, 25 Jul 2026.
@@ -198,6 +206,10 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the 280
 - [ ] Power off via the switch on the left arm, then wait a couple of minutes for reconnection — a commenter, Facebook, 22 Sep 2026.
 ## M. What not to expect — known limits to confirm
 
+- [ ] Do not assume exact OCR: Meta AI may summarise, omit or invent details rather than read a page word for word; check columns, dates, numbers and every line against the original. Avoid using it as the only reader for sensitive or financial information.
+- [ ] It may repeat an earlier view when you present a new object or document. Try an explicit "look and read" or "what am I holding" prompt, but treat this as a user-reported workaround, not a guaranteed refresh command.
+- [ ] It can misidentify ordinary objects (one totally blind user reported an empty garbage-bag holder described as a tissue holder) and may stop responding in shops with a prompt to keep the Meta AI app open on the phone.
+- [ ] Gen 3 hardware is not immune to failure: one user reported speaker failure after about five hours, unresponsive to soft/factory resets. This is an individual report, not a failure-rate estimate.
 - [ ] Number plates and some medical labels: the AI refuses to read them.
 - [ ] Gender: it will say "two people in front of me" but not their gender.
 - [ ] Left and right can come out reversed for obstacles.
