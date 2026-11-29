@@ -125,7 +125,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the rep
 - [ ] Note: the return translation appears on screen — the other person cannot hear it from the glasses' speaker.
 
 - [ ] Use Live AI for reading rather than "Hey Meta" prompts — better results — a commenter, Facebook, 13 Jan 2026.
-- [ ] Conversation Focus has a 3-hour monthly free allowance; subscribing gives 15 hours a month — a commenter, Facebook, 11 Jul 2026.  confirmed by the Meta Help Center text above, SmartGlasses, 23 Jun 2026. (Groups.io archive)
+- [ ] Historical June–July 2026 report: Conversation Focus had a 3-hour monthly free allowance and 15 hours/month for Premium. Verify the current allowance and subscription name in Meta's live plan information before relying on these figures.
 - [ ] Microphone-enhancement setting for loud environments; "conversation boost" feature — a commenter, Facebook, 6 Jan 2026.
 - [ ] Detailed Responses toggle: Meta AI app > glasses settings > "Detailed Responses" — a commenter, Facebook, 10 Mar 2026.
 - [ ] Gen 3 on-device OCR "isn't quite released yet" — a commenter, Facebook, 3 Oct 2026. (Unverified.)
@@ -360,7 +360,7 @@ A checklist for demoing Meta Ray-Ban glasses to a blind user, built from the rep
 - [ ] Note: if call audio comes through the phone speaker instead of the glasses on Messenger/WhatsApp/Be My Eyes/Aira calls, try iOS Call Audio Routing set to Bluetooth — Sree, SmartGlasses, 25 May 2026. (Groups.io archive) (Unverified fix.)
 - [ ] Ask whether there is a dog ahead while walking with a guide dog (reported to work at 30+ feet) — and note Live AI will not alert you unprompted; ask it, or use OOrion for a running commentary — Heidi / Tessa, SmartGlasses, 10–11 Jun 2026. (Groups.io archive)
 - [ ] Try ScribeMe Beta for a directional sign with arrows and for identifying your Lyft car — Jeff Kenyon, SmartGlasses, 11 Jun 2026. (Groups.io archive)
-- [ ] Note: the built-in turn-by-turn GPS guidance may give the distance and then go silent — check whether it actually narrates while you walk — Ibrahim Abedrabbo, SmartGlasses, 2 Jun 2026. (Groups.io archive)
+- [ ] Historical report (2 Jun 2026, before Meta v28): built-in navigation sometimes gave a distance and then went silent. Retest current turn-by-turn guidance and note whether this older failure still occurs — Ibrahim Abedrabbo, SmartGlasses. (Groups.io archive)
 - [ ] Try "Hey Meta, look and read this info" / "Hey Meta, look and read directions" for cooking instructions on a box — note that the glasses sometimes invent a wrong temperature/time instead of saying they cannot see the instructions — Troy Burnham / Monte Single, SmartGlasses, 1 Jun 2026. (Groups.io archive)
 - [ ] Frozen-meal box orientation tip: put the box on the table long side left-to-right, feel for the flap edge at the ends — if the flap edges are on the bottom you are looking at the front; turn the box over, the cooking directions are usually on the back — Monte Single, SmartGlasses, 25 Jun 2026. (Groups.io archive)
 - [ ] Note: the automatic battery-percentage announcement on putting the glasses on can disappear (e.g. after re-pairing/updating) and then occur only after a full power-off reboot — Tom Behler, SmartGlasses, 21 Jun 2026. (Groups.io archive)
